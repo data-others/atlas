@@ -1,0 +1,26 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Fang-Cheng Yeh / Fiber Data Hub (https://brain.labsolver.org)
+
+Unless otherwise noted below, the harmonized diffusion MRI templates and
+derived metric templates published in the Releases of this repository
+(rhesus, marmoset, rat, and mouse) are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Exception / Additional Terms — Human Template Release:
+The human diffusion signal template (tag: human) is derived from the WU-Minn
+Human Connectome Project Young Adult (HCP-YA) cohort and is additionally
+governed by the WU-Minn HCP Consortium Open Access Data Use Terms
+(https://www.humanconnectome.org/study/hcp-young-adult/document/wu-minn-hcp-consortium-open-access-data-use-terms).
+Users must acknowledge the WU-Minn HCP Consortium and cite the primary
+source cohorts listed in each release's notes.
+
+Source Cohort Attributions:
+- Human (N = 1,026): WU-Minn HCP-YA (ConnectomeDB Open Access)
+- Rhesus macaque (N = 75): UNC-Wisconsin Neurodevelopment MRI (Creative Commons / 3D Slicer License; NITRC uncuw_macdevmri)
+- Common marmoset (N = 108): RIKEN Brain/MINDS NA216 (CC BY 4.0; doi:10.24475/bminds.mri.thj.4624)
+- Rat (N = 11): OpenNeuro ds004305 saline controls (CC0 1.0)
+- Mouse (N = 42): NYU in-vivo mouse (CC BY 4.0; doi:10.5281/zenodo.8120834) and UWO WT C57BL/6 (CC BY 4.0; doi:10.5281/zenodo.23129686, 23158683)
+
+Note: The root README.md documents the CHA gray-matter atlas in this repository.
