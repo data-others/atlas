@@ -1,0 +1,17 @@
+Agreement:
+Source: RIKEN Brain/MINDS -- The Brain/MINDS 3D Digital Marmoset Brain Atlas Version 2.0 (BMA2.0)
+Repository: https://doi.org/10.6084/m9.figshare.29992687.v5
+License: Creative Commons Attribution 4.0 International (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/)
+
+This atlas is derived from BMA2.0_regions_label.nii.gz (100 um, 636 bilateral regions) and BMA2.0_regions_list.ctbl.
+It was nonlinearly registered via brain-masked BMA2.0_avg_invivo_T2WI.nii.gz (n=446) to DSI Studio's Pitt/MBMv3 marmoset template space (marmoset_T2w.nii.gz, 200x250x135, 0.2 mm isotropic, int16, majority assignment interpolation; 633/636 regions preserved; 3 sub-voxel nuclei omitted at 0.2 mm: RH/LH APir and RH PBG).
+
+Changes made:
+- Brain-masked T2WI nonlinear registration from BMA2.0 RAS space to DSI Studio Pitt/MBMv3 space (RAS+ NIfTI srow preserved, verified no left-right flip: RH x=+5.06 mm, LH x=-5.14 mm).
+- Resampled to 0.2 mm isotropic int16 with majority assignment interpolation.
+- Converted BMA2.0_regions_list.ctbl to DSI Studio label table format (RikenBMA2.txt, replacing ":_" with "_" in region names).
+
+Primary Citation:
+Gong, R., Ichinohe, N., Abe, H., Yamamori, T., Okano, H., Woodward, A., et al. (2026).
+Brain/MINDS Marmoset Brain Atlas 2.0: Population Cortical Parcellation With Multi-Modal Templates.
+Scientific Data. https://doi.org/10.1038/s41597-026-06601-z
